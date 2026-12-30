@@ -62,10 +62,8 @@ The application identifies products whose available quantity has reached or fall
 - Calculate the total inventory value.
 - View inventory details category-wise.
 - View inventory details product-wise.
-```
 
 Database Design
-
 The project uses PostgreSQL for storing inventory information. SQLAlchemy is used to connect the application with the database.
 
 The database contains three main tables:
@@ -242,5 +240,8 @@ Open the following URL in your browser:
 http://127.0.0.1:8000/docs
 
 Swagger UI allows users to test different API endpoints, send request data, and check the responses.
+
+
+
 
 

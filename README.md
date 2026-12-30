@@ -109,6 +109,7 @@ Relationships
 Business Logic:
 
 1. Stock In
+
 When a new product is received, the available stock increases.
 
 Formula:
@@ -121,7 +122,7 @@ Current stock = 15
 
 Issued quantity = 3
 
-New stock = 12
+New stock = 18
 
 The application checks available stock before processing a stock-out operation to prevent negative inventory.
 

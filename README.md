@@ -105,61 +105,36 @@ Relationships
 - Each product is linked to a category.
 - Each stock movement is linked to a product.
 
- API Endpoints
-
-1. Category APIs
-
-| Method | Endpoint | Purpose |
-| POST | /categories | Add category |
-| GET | /categories | View categories |
-| PUT | /categories/{category_id} | Update category |
-| DELETE | /categories/{category_id} | Delete category |
-
-2. Product APIs
-
-| Method | Endpoint | Purpose |
-| POST | /products` | Add product |
-| GET | /products | View, search and filter products |
-| GET | /products/{product_id} | View one product |
-| PUT | /products/{product_id} | Update product |
-| DELETE | /products/{product_id} | Delete product |
-| GET | /products/low-stock | View low-stock products |
-
-3. Stock APIs
-
-| Method | Endpoint | Purpose |
-| POST | /stock/in | Add stock |
-| POST | /stock/out | Issue stock |
-| GET | /products/{product_id}/movements | View stock history |
-
-3. Report APIs
-
-| Method | Endpoint | Purpose |
-| GET | /reports/summary | Overall inventory summary |
-| GET | /reports/by-category | Category-wise report |
-| GET | /reports/by-product | Product-wise report |
-
+ 
 Business Logic:
 
 1. Stock In
 When a new product is received, the available stock increases.
+
 Formula:
+
 New stock = Current stock + received quantity
+
 Example:
+
 Current stock = 15
 
 Issued quantity = 3
+
 New stock = 12
 
 The application checks available stock before processing a stock-out operation to prevent negative inventory.
 
 Low Stock Calculation
+
 A product is considered low in stock when:
 Available Quantity <= Minimum Stock Level
 
 Example:
 Available quantity = 5
+
 Minimum stock level = 10
+
 The product is identified as a low-stock product.
 
 Stock OUT (Issue Stock)
